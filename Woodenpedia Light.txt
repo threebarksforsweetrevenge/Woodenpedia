@@ -2,9 +2,9 @@
 :root {
     --page-width: 65rem;
     /* https://www.wallpaperflare.com/brown-wooden-surface-wallpaper-176678 */
-    --wood-texture-image: url("https://raw.githubusercontent.com/Atomlxe/Woodenpedia/refs/heads/main/resources/wood%20light.jpg");
+    --wood-texture-image: url("https://raw.githubusercontent.com/threebarksforsweetrevenge/Woodenpedia/refs/heads/main/resources/wood%20light.jpg");
     /* https://img.freepik.com/premium-photo/close-upkraft-beige-paper-texture-background_1285675-203.jpg?w=1400 */
-    --paper-texture-image: url("https://raw.githubusercontent.com/Atomlxe/Woodenpedia/refs/heads/main/resources/paper%20light.jpg");
+    --paper-texture-image: url("https://raw.githubusercontent.com/threebarksforsweetrevenge/Woodenpedia/refs/heads/main/resources/paper%20light.jpg");
 }
 
 body {
